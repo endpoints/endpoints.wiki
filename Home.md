@@ -5,4 +5,4 @@ Welcome to the endpoints wiki!
 1. [Architecture](Architecture)
   1. [Views](Architecture-Views)
     1. [Decomposition/Uses View](Architecture-Views-DecompositionUses)
-    1. [Layer View](Architecture-Views-Layers)
+    1. [Layer View](Architecture-Views-Layer)
